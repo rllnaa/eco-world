@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoWorld - Simulasi Ekosistem Mini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌿 EcoWorld: Dinamika Populasi Sederhana</h1>
+
+    <div id="app-container">
+        
+        <div id="control-panel">
+            <h2>Statistik Real-Time</h2>
+            <p>Tumbuhan: <span id="plant-count">0</span></p>
+            <p>Kelinci: <span id="rabbit-count">0</span></p>
+            <p>Serigala: <span id="wolf-count">0</span></p>
+            
+            <div class="controls">
+                <button id="start-btn">Mulai Simulasi</button>
+                <button id="reset-btn">Atur Ulang</button>
+            </div>
+            
+            <p class="note">Catatan: Kelinci makan Tumbuhan. Serigala makan Kelinci. Semua butuh energi.</p>
+        </div>
+
+        <div id="simulation-canvas">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
