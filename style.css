@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+h1 {
+    color: #38761d;
+}
+
+#app-container {
+    display: flex;
+    gap: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#simulation-canvas {
+    width: 600px;
+    height: 400px;
+    background-color: #70c46b; /* Warna Padang Rumput */
+    border: 2px solid #5a5a5a;
+    position: relative;
+    overflow: hidden; /* Pastikan objek tetap di dalam batas */
+}
+
+#control-panel {
+    width: 250px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #eaf7e9;
+}
+
+#control-panel p {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+#start-btn {
+    background-color: #38761d;
+    color: white;
+}
+
+#reset-btn {
+    background-color: #cc0000;
+    color: white;
+}
+
+.note {
+    font-size: 0.8em;
+    color: #5a5a5a;
+    margin-top: 15px;
+}
+
+/* Styling Objek Entitas */
+.entity {
+    position: absolute;
+    border-radius: 50%;
+    transition: left 0.1s linear, top 0.1s linear; /* Animasi pergerakan halus */
+}
+
+.plant {
+    width: 8px;
+    height: 8px;
+    background-color: #008000;
+}
+
+.rabbit {
+    width: 12px;
+    height: 12px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+}
+
+.wolf {
+    width: 14px;
+    height: 14px;
+    background-color: #4a4a4a;
+}
